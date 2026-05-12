@@ -1,4 +1,4 @@
-# SEU_skripta
+# SEU SKRIPTA
 # SKRIPTA ZA ISPIT – SUSTAVI ELEKTRONIČKOG UČENJA (SEU)
 **Kolegij: Sustavi elektroničkog učenja | FIPU | Diplomski studij**
 *Autor: Izv. prof. dr. sc. Snježana Babić*
